@@ -1,0 +1,43 @@
+{
+  "short_name": "Bills Tracker",
+  "name": "Bills Tracker",
+  "description": "Track and share expenses with a Google Drive Spreadsheet.",
+  "orientation": "portrait",
+  "display": "fullscreen",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "theme_color": "#ffffff",
+  "background_color": "#38B44E",
+  "screenshots": [
+    {
+      "src": "img/screens/cover.png",
+      "sizes": "1080x1080",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Cover"
+    },
+    {
+      "src": "img/screens/home.png",
+      "sizes": "360x640",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Home"
+    }
+  ]
+}
